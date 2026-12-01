@@ -53,20 +53,20 @@ Sunday                   58 commits          ███████████�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Rust                     20 mins             ██████████░░░░░░░░░░░░░░░   39.35 % 
-TypeScript               10 mins             █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-Markdown                 9 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-TOML                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
-YAML                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Rust                     20 mins             ██████████░░░░░░░░░░░░░░░   39.66 % 
+TypeScript               10 mins             █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
+Markdown                 9 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
+TOML                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+YAML                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
 
 🔥 Editors: 
-VS Code                  53 mins             █████████████████████████   100.00 % 
+VS Code                  52 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ktee                     53 mins             █████████████████████████   100.00 % 
+ktee                     52 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  53 mins             █████████████████████████   100.00 % 
+Windows                  52 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -90,7 +90,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/codesfromshad/codesfromshad/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 04:44:11 UTC
+ Last Updated on 01/12/2026 12:34:09 UTC
 <!--END_SECTION:waka-->
 
 <!--
