@@ -53,20 +53,16 @@ Sunday                   58 commits          ███████████�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Rust                     20 mins             ██████████░░░░░░░░░░░░░░░   39.66 % 
-TypeScript               10 mins             █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
-Markdown                 9 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
-TOML                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
-YAML                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  52 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-ktee                     52 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  52 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -90,7 +86,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/codesfromshad/codesfromshad/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 12:34:09 UTC
+ Last Updated on 02/12/2026 18:47:06 UTC
 <!--END_SECTION:waka-->
 
 <!--
