@@ -53,9 +53,8 @@ Sunday                   58 commits          ███████████�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-TypeScript               1 min               █████████████████░░░░░░░░   67.47 % 
-Markdown                 0 secs              ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-Rust                     0 secs              ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+TypeScript               1 min               █████████████████████░░░░   82.17 % 
+Rust                     0 secs              ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
 
 🔥 Editors: 
 VS Code                  2 mins              █████████████████████████   100.00 % 
@@ -88,7 +87,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/codesfromshad/codesfromshad/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 02:52:10 UTC
+ Last Updated on 22/12/2026 04:34:21 UTC
 <!--END_SECTION:waka-->
 
 <!--
